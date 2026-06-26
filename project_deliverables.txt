@@ -1,0 +1,4 @@
+Project Title: Student Mini Project Portal
+Deliverables: Complete source codes, assets, and design schemas.
+Status: Drafted
+Date: June 25, 2026
